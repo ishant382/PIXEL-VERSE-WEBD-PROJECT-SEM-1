@@ -16,7 +16,6 @@
 - **Categories** (`categories.html`) — Game categories section
 - **Gaming News** (`news.html`) — Gaming news and updates
 - **About** (`about.html`) — About Pixel Verse
-- **Contact** (`contact.html`) — Contact form
 - **Register** (`register.html`) — User registration form
 
 ## Project Structure
@@ -26,7 +25,6 @@ Pixel Verse/
 ├── about.html
 ├── action.html
 ├── categories.html
-├── contact.html
 ├── games.html
 ├── index.html
 ├── news.html
