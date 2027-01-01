@@ -41,5 +41,5 @@ Pixel Verse/
 2. Right-click `index.html` and click **Open with Live Server**, or open `index.html` directly in your browser.
 
 ## Author
-Ishant Jaiswal
+Ishant Jaiswal <br>
 2026B01011006
